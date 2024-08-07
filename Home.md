@@ -1,4 +1,4 @@
-# Overview
+# Home
 CommandCrafter is a Minecraft Fabric mod with various tools to make developing datapacks easier.
 
 Currently, this currently includes the following featurs:
