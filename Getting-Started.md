@@ -1,0 +1,45 @@
+# Getting Started
+
+## Installation
+
+### Mod
+
+Currently, since the mod isn't finished, the only download option is to build it yourself by cloning this repository and running `./gradlew build` in the root directory. The built mod will appear in `build/libs`.
+
+Once the mod is done, it will also be available on Modrinth, CurseForge and as a Github release.
+
+If you didn't download the mod through a launcher, you'll have to put the mod `.jar` file in the `mods` directory of your Minecraft instance.
+
+### VSCode Extension
+
+As of now, the extension also needs to be run by building it yourself. This can be done by running `npm install`, `npm install -g @vscode/vsce` and `vsce package` in the `editor_extensions/vscode/commandcrafter` directory, which will generate a `.vsix` file that can be used to install the extension in your editor.
+
+## First Steps
+
+### Language Server
+
+Once CommandCrafter is installed, the easiest way to use the language server is to first start Minecraft and then start VSCode and open your datapack folder, which will let VSCode automatically connect to your Minecraft instance. Alterantively, if you started VSCode first, you can open the "Minecraft Console" view yourself, which provides a button for manually starting the language client. Otherwise, the view will open automatically once Minecraft is connected.
+
+You should now have the Minecraft log in the "Minecraft Console" view, as well as an input field for running commands. More importantly, you should also have syntax highlighting, error highlighting, auto completions, hover providers and definition providers in your editor, all coming from the running Minecraft. Depending on the theme you are using, highlighting might not work or might require additional settings, in case the theme doesn't support semantic tokens by default. Regarding auto completions, it is also important to remember that VSCode might now always requests completions, but you can still get some by pressing `Ctrl + Space`.
+
+### Debugger
+
+To use the debugger, you can let VSCode generate a `launch.json` file, which should contain a default run configuration that, upon starting the debugger by pressing `F5`, will connect to Minecraft and enable debugging all functions that are run in Minecraft. Addtionally, it is possible to add the "Minecraft: Debug Function" run configuration, which will let you run a certain function upon starting the debugger and only debug within this function invocation.
+
+Breakpoints within functions and function tags will now be resolved once Minecraft connected to a server that also has the mod installed. Once a breakpoint is hit, you will be able to step through the execution while monitoring the function's context.
+
+The way debugging functions works, is that you can step over commands as expected, but when a command consists of multiple sections (like `execute at @a if block ~ ~ ~ water run function my_function`), you can also use the "step in" action to go through the sections. Here, the order in which Minecraft executes the sections will be preserved, which means that after a step in into for example `if block ~ ~ ~ water` happened, you can use "Step over" to go through all the players for which this section is run before moving on to the next section by running "step in" once again, which will move back to the context of the first player (who passed the condition). When the last section is either the `function` command or `execute if function` command, you can also use "Step in" to step into the function call.
+
+For more "Step in" options, there is the "Step in targets" action (`Ctrl + F11`), which can give you multiple options for where you want to step next. In the case of CommandCrafter, those options will include stepping into the start of the next segment (like the normal "Step in" action), stepping into the next segment but following the current context (for example, when you have stepped to a certain player in the `if block ~ ~ ~ water` section, this lets you directly go to the same player in the `run function` section instead of going back to the first player), and stepping into a call that is invoked by the section (like stepping into a function called by `execute if function`).
+
+If you pause within a function that contains macros, the debugging will happen in a new file that contains the commands of the function with the macros filled in. Additionally, the breakpoints from the original function file will be mirrored in the new file.
+
+### Parser
+
+Last but not least, CommandCrafter expands on the mcfunction parser, which can still parse vanilla functions, but also lets you configure the language to make developing datapacks easier, which is done by starting a line in your function with the `@language` directive that lets you select and configure the language that is used for parsing the function. Currently, CommandCrafter only offers the `vanilla` language with the following configuration options:
+- `@language vanilla` - the vanilla parser
+- `@language vanilla(easyNewLine)` - this lets you write commands that span multiple lines without writing a `\` at the end of each line, by simply indenting the lines that continue the command
+- `@language vanilla(inlineResources)` - this lets you specify functions and tags that are only used in one place directly where they are used (for example inline functions with curly braces: `execute if function { return 1 }` and inline tags with parentheses: `kill @a[type=(minecraft:marker, minecraft:armor_stand)]`)
+- `@language vanilla(improved)` - the short form of `@language vanila(easyNewLine, inlineResources)`, a combination of the two options
+
+The specified language is then used to parse the file until the next `@language` directive is encountered.ö
