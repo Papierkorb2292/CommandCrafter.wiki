@@ -18,9 +18,13 @@ As of now, the extension also needs to be run by building it yourself. This can 
 
 Once CommandCrafter is installed, the easiest way to use the language server is to first start Minecraft and then start VSCode and open your datapack folder, which will let VSCode automatically connect to your Minecraft instance. Alterantively, if you started VSCode first, you can open the "Minecraft Console" view yourself, which provides a button for manually starting the language client. Otherwise, the view will open automatically once Minecraft is connected.
 
+Note that the Language Server service is currently only provided by the Minecraft Client, not the Server. Thus, if you want to connect to it, the VSCode extension needs to connect to your client.
+
 You should now have the Minecraft log in the "Minecraft Console" view, as well as an input field for running commands. More importantly, you should also have syntax highlighting, error highlighting, auto completions, hover providers and definition providers in your editor, all coming from the running Minecraft. Depending on the theme you are using, highlighting might not work or might require additional settings, in case the theme doesn't support semantic tokens by default. Regarding auto completions, it is also important to remember that VSCode might now always requests completions, but you can still get some by pressing `Ctrl + Space`.
 
 ### Debugger
+
+Note that, like with the Language Server service, the debugger is also currently only provided by the Minecraft Client, not the Server. Thus, if you want to connect to it, the VSCode extension needs to connect to your client.
 
 To use the debugger, you can let VSCode generate a `launch.json` file, which should contain a default run configuration that, upon starting the debugger by pressing `F5`, will connect to Minecraft and enable debugging all functions that are run in Minecraft. Addtionally, it is possible to add the "Minecraft: Debug Function" run configuration, which will let you run a certain function upon starting the debugger and only debug within this function invocation.
 
