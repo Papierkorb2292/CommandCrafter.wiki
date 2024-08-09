@@ -36,6 +36,8 @@ For more "Step in" options, there is the "Step in targets" action (`Ctrl + F11`)
 
 If you pause within a function that contains macros, the debugging will happen in a new file that contains the commands of the function with the macros filled in. Additionally, the breakpoints from the original function file will be mirrored in the new file.
 
+As of now, you can not view scoreboards or storages in VSCode while debugging, but this feature is planned for the future. Until then, you can use the mod [MultiScoreboard](https://github.com/Papierkorb2292/MultiScoreboard) instead, which allows you to view multiple scoreboards and nbt data on the sidebar, even while the debugger is paused.
+
 ### Parser
 
 Last but not least, CommandCrafter expands on the mcfunction parser, which can still parse vanilla functions, but also lets you configure the language to make developing datapacks easier, which is done by starting a line in your function with the `@language` directive that lets you select and configure the language that is used for parsing the function. Currently, CommandCrafter only offers the `vanilla` language with the following configuration options:
