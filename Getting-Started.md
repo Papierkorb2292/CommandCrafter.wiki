@@ -48,4 +48,6 @@ Last but not least, CommandCrafter expands on the mcfunction parser, which can s
 - `@language vanilla(inlineResources)` - this lets you specify functions and tags that are only used in one place directly where they are used (for example inline functions with curly braces: `execute if function { return 1 }` and inline tags with parentheses: `kill @a[type=(minecraft:marker, minecraft:armor_stand)]`)
 - `@language vanilla(improved)` - the short form of `@language vanila(easyNewLine, inlineResources)`, a combination of the two options
 
-The specified language is then used to parse the file until the next `@language` directive is encountered.ö
+The specified language is then used to parse the file until the next `@language` directive is encountered.
+
+You can transpile those new parser features using the `/datapack build <datapack>` command, which will output the final vanilla datapack as a zip file under `saves/<your world>/builtDatapacks/`
