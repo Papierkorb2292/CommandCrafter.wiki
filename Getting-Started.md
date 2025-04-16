@@ -24,6 +24,8 @@ Note that the Language Server service is currently only provided by the Minecraf
 
 Once VSCode is connected to Minecraft, you should get all the nice language server stuff, like syntax highlighting, errors, auto completions, hover providers etc. for functions and JSON files in datapacks. Additionally, VSCode should automatically focus the Minecraft log in the "Minecraft Console" view, as well as an input field for running commands. Here, you can also view the log of connected servers, if they have CommandCrafter installed, by selecting the "server" channel. Depending on the theme you are using, highlighting might not work or might require additional settings, in case the theme doesn't support semantic tokens by default. Regarding auto completions, it is also important to remember that VSCode might not always requests completions, but you can still get some by pressing `Ctrl + Space`.
 
+Furthermore, once the language server is connected and you enter a world, you can edit scoreboards and storages in VSCode using the "Scoreboard/Storage Viewer" at the bottom of the "Explorer" tab.
+
 [More info](LanguageServer)
 
 ## Debugger
