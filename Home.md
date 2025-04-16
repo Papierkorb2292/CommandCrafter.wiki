@@ -1,9 +1,9 @@
 CommandCrafter is a Minecraft Fabric mod with various tools to make developing datapacks easier.
 
 Currently, this includes the following featurs:
-- A new function parser that lets you optionally use a new syntax
-- Language server (with syntax highlighting, error detection, completion providers and definition providers)
-- A complete debugger for function files
+- [Language server (with syntax highlighting, error detection, completion providers, definition providers, etc.)](LanguageServer)
+- [A complete debugger for function files](Debugger)
+- [A new function parser that lets you optionally use a new syntax](Parser)
 
 Both the language server and the debugger also require the CommandCrafter vscode extension to be used.
 
