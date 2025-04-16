@@ -26,3 +26,7 @@ Addtionally, when inside a function tag or when a command returned a result, the
 ## Macros
 
 When the debugger pauses inside a function with macros, it will open a new file that contains all the commands of the functions with the inserted macro values. All the breakpoints from the original file will be copied into the new file, but you can also add or remove more breakpoints in the new file. Additionally, the debugger will show all of the macro arguments as variables in VSCode, but the macros can't be modified.
+
+## Command Output
+
+When stepping over commands, the commmand output written by those commands can be viewed in VSCode's debug console.
