@@ -1,4 +1,6 @@
-The debugger lets you step through functions and function tags while keeping track of the command context. 
+The debugger lets you step through functions and function tags while keeping track of the command context.
+
+By default, the debugger is only offered by the Minecraft client, but a serverside debugger connection can be enabled in the [config](Config). However, connecting directly to the server is *not* necessary to debug on dedicated servers, because the client will communicate with the server as well. The functionality of the debugger is unaffected.
 
 ## Starting the debugger
 

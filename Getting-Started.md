@@ -20,7 +20,7 @@ Alternatively, you can also build it yourself by running `npm install`, `npm ins
 
 Once CommandCrafter is installed, the easiest way to use the language server is to first start Minecraft and then start VSCode and open your datapack folder, which will let VSCode automatically connect to your Minecraft instance.
 
-Note that the Language Server service is currently only provided by the Minecraft Client, not the Server. Thus, if you want to connect to it, the VSCode extension needs to connect to your client.
+Note that (by default) the Language Server service is only provided by the Minecraft client, not the server. Thus, if you want to connect to it, the VSCode extension needs to connect to your client.
 
 Once VSCode is connected to Minecraft, you should get all the nice language server stuff, like syntax highlighting, errors, auto completions, hover providers etc. for functions and JSON files in datapacks. Additionally, VSCode should automatically focus the Minecraft log in the "Minecraft Console" view, as well as an input field for running commands. Here, you can also view the log of connected servers, if they have CommandCrafter installed, by selecting the "server" channel. Depending on the theme you are using, highlighting might not work or might require additional settings, in case the theme doesn't support semantic tokens by default. Regarding auto completions, it is also important to remember that VSCode might not always requests completions, but you can still get some by pressing `Ctrl + Space`.
 
@@ -30,7 +30,7 @@ Furthermore, once the language server is connected and you enter a world, you ca
 
 ## Debugger
 
-Note that, like with the Language Server service, the debugger is also currently only provided by the Minecraft Client, not the Server. Thus, if you want to connect to it, the VSCode extension needs to connect to your client.
+Note that, like with the Language Server service, the debugger is also only provided by the Minecraft client by default. Thus, if you want to connect to it, the VSCode extension needs to connect to your client.
 
 To use the debugger, you can let VSCode generate a `launch.json` file, which should contain a default launch configuration that will connect to Minecraft and enable debugging all functions that are run in Minecraft. To start the generated launch configuration, press F5. Alternatively, it is possible to add the "Minecraft: Debug Function" launch configuration, which will let you run a certain function upon starting the debugger and only debug within this function invocation.
 
