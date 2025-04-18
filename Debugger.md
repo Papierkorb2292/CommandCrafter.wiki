@@ -21,7 +21,7 @@ When debugging commands with multiple subcommands like `execute`, it is importan
 
 ## Variables
 
-Whenever the debugger is paused in a function or function tag, it shows you the current command context as a variable. This context includes the position/rotation of the command, the dimension of the command and the `@s` entity. The debugger also lets you edit each of those values.
+Whenever the debugger is paused in a function or function tag, it shows you the current command context as a variable. This context includes the position/rotation of the command, the dimension of the command and the `@s` entity. The debugger also lets you edit each of those values. Scoreboards and storages are not provided as variables, but they can be accessed through the Scoreboard/Storage Viewer.
 
 Addtionally, when inside a function tag or when a command returned a result, the debugger lets you access and edit the `result` and `success` values.
 

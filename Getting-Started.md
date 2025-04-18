@@ -42,7 +42,7 @@ For more "Step in" options, there is the "Step in targets" action (`Ctrl + F11`)
 
 If you pause within a function that contains macros, the debugger will show a new file that contains the commands of the function with the macros filled in. Additionally, the breakpoints from the original function file will be mirrored in the new file.
 
-As of now, you can not view scoreboards or storages in VSCode while debugging, but this feature is planned for the future. Until then, you can use the mod [MultiScoreboard](https://github.com/Papierkorb2292/MultiScoreboard) instead, which allows you to view multiple scoreboards and nbt data on the sidebar, even while the debugger is paused.
+While debugging, you can continue to use the Scoreboard/Storage viewer to see the state your function is working with in addition to seeing the command context, macros and function results as variables in VSCode.
 
 [More Info](Debugger)
 
