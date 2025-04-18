@@ -42,8 +42,8 @@ schedule function {
 ## Transpiling to vanilla syntax
 
 However useful those features might be, it would annoying if datapacks using those features could only run when the mod is installed. Because of this, the mod also offers a way to convert datapacks written with it to a vanilla datapack. This is done with the `/datapack build <Datapack>` command, which outputs the datapack as a zip file under `saves/<World>/builtDatapacks/`. The command can optionally take the following arguments:
-`keepDirectives`: Functions are kept the way they are and not transpiled for vanilla
-`functionPermissionLevel=<Level>`: Defines the permission level that should be used when parsing function files.
+- `keepDirectives`: Functions are kept the way they are and not transpiled for vanilla
+- `functionPermissionLevel=<Level>`: Defines the permission level that should be used when parsing function files.
 
 ### Examples:
 
