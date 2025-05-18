@@ -17,10 +17,19 @@ The following options are available in the settings:
 
 ### Feature keys
 
-Currently, only the analyzer has optional features. Its optional features are: `completions`, `hovers`, `definitions`, `diagnostics` and `semanticTokens`, which are all enabled by default. To specify one of those features in the feature config across all files, you can use keys like `analyzer.completions`, `analyzer.hovers` etc.
+#### Analyzer
+
+The analyzer providing highlighting, errors, etc. has a few optional features that can be disabled: Its optional features are: `completions`, `hovers`, `definitions`, `diagnostics` and `semanticTokens`, which are all enabled by default. To specify one of those features in the feature config across all files, you can use keys like `analyzer.completions`, `analyzer.hovers` etc.
 
 If you want to specify one of those features in only specific types of files, you can add the name of the analyzer after `analyzer`. Two types of analyzers currently exist: `mcfunction` and `json`. For example, if you want to specify a feature only for json/mcmeta files, you can use keys like `analyzer.json.completions`.
 
 Additionally, the JSON analyzer also lets you specify the type of json files after `json`. Possible options are: `packmeta`, `scoreboardStorage`, or any folder inside the `data`/`assets` directory such as `advancement`, `atlases`, `banner_pattern`,`item_modifier`,`tags/block`, `worldgen/biome` etc. For example, if you want to specify a feature only for predicates, you can use keys like `analyzer.json.predicate.diagnostics`.
 
 If two entries affect the same file, the more specific entry will be used. For example, one entry could disable all diagnostics and another could enable it only for item modifiers. In that case, diagnostics will be provided in item modifiers but not in other files.
+
+#### Automatic reload
+
+CommandCrafter makes it possible to automatically reload your packs upon saving a file. This can be enabled with the following feature keys:
+- `autoreload.resourcepack` - Reloads resources when saving any file that is part of a resourcepack. (When saving a shader, only shaders will be reloaded)
+- `autoreload.datapack_json`- Reloads datapacks when saving a .json file in a datapack if that file is reloadable. if the file is not reloadable, a log message will be displayed informing you that the world has to be restarted to load changes.
+- `autoreload.datapack_functions` - Reloads datapacks when saving a function file in a datapack. This could cause problems when saving an unfinished command that has unintended consequences.
