@@ -14,6 +14,7 @@ The settings of the VSCode Extension can be found by searching for "CommandCraft
 The following options are available in the settings:
 - `Command Crafter: Minecraft Address` (string): The network address on which the extension can open the CommandCrafter services. The default is `localhost:52853`.
 - `Command Crafter: Feature Config` (object): A map of feature names to `"enable"` or `"disable"`. This lets you enable or disable certain features of CommandCrafter. For example, if you want to disable semantic tokens because you have another extension that already does syntax highlighting, you can add an entry with the key `analyzer.semanticTokens` and set it to `"disable"`. [More info on possible keys](#feature-keys). The default is an empty map.
+- `CommandCrafter: Check Extension Compatiblity` (boolean): Whether the extension sould scan for possible conflicts with other extensions (like for syntax highlighting) and prompt the user to fix the conflicts. The default is `true`.
 
 ### Feature keys
 
