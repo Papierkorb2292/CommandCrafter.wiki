@@ -20,7 +20,7 @@ Alternatively, you can also build it yourself by running `npm install`, `npm ins
 
 Once CommandCrafter is installed, the easiest way to use the language server is to first start Minecraft and then start VSCode and open your datapack folder, which will let VSCode automatically connect to your Minecraft instance.
 
-Note that (by default) the Language Server service is only provided by the Minecraft client, not the server. Thus, if you want to connect to it, the VSCode extension needs to connect to your client.
+Note that (by default) the Language Server service is only provided by the Minecraft client, not the server. Thus, if you want to connect to it, the VSCode extension needs to connect to your client. But it is still recommended to install the mod on the server too, because many features work better when the client is able to communicate with the server.
 
 Once VSCode is connected to Minecraft, you should get all the nice language server stuff, like syntax highlighting, errors, auto completions, hover providers etc. for functions and JSON files in datapacks. Additionally, VSCode should automatically focus the Minecraft log in the "Minecraft Console" view, as well as an input field for running commands. Here, you can also view the log of connected servers, if they have CommandCrafter installed, by selecting the "server" channel. Depending on the theme you are using, highlighting might not work or might require additional settings, in case the theme doesn't support semantic tokens by default. Regarding auto completions, it is also important to remember that VSCode might not always requests completions, but you can still get some by pressing `Ctrl + Space`.
 
