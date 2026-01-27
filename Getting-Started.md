@@ -42,7 +42,7 @@ For more "Step in" options, there is the "Step in targets" action (`Ctrl + F11`)
 
 If you pause within a function that contains macros, the debugger will show a new file that contains the commands of the function with the macros filled in. Additionally, the breakpoints from the original function file will be mirrored in the new file.
 
-While debugging, you can continue to use the Scoreboard/Storage viewer to see the state your function is working with in addition to seeing the command context, macros and function results as variables in VSCode.
+While debugging, you can continue to use the Scoreboard/Storage viewer to see the state your function is working with in addition to seeing the command context, macros and function results as variables in VSCode. More info is also available if you hover over command arguments or paste them into the debug console.
 
 [More Info](Debugger)
 
