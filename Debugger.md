@@ -24,7 +24,7 @@ When debugging commands with multiple subcommands like `execute`, it is importan
 Whenever the debugger is paused in a function or function tag, it shows you the current command context as a variable. This context includes the position/rotation of the command, the dimension of the command and the `@s` entity. The debugger also lets you edit each of those values.
 Addtionally, when inside a function tag or when a command returned a result, the debugger lets you access and edit the `result` and `success` values.
 
-If you want more info, the debugger also lets you to hover over the following command arguments to evaluate them: predicates, selectors, nbt paths, slot ranges, positions, rotations, scores, `execute if|unless` (except for `execute if|unless function`). You can also paste any of these arguments (like `@p SelectedItem.id` or `~ ~ ~ container.*`) into the debug console to see the result, even if the debugger is not paused. Furthermore, the debug console allows you to run any command by prefixing it with `/`.
+If you want more info, the debugger also lets you hover over the following command arguments to evaluate them: predicates, selectors, nbt paths, slot ranges, positions, rotations, scores, `execute if|unless` (except for `execute if|unless function`). You can also paste any of these arguments (like `@p SelectedItem.id` or `~ ~ ~ container.*`) into the debug console to see the result, even if the debugger is not paused. Furthermore, the debug console allows you to run any command by prefixing it with `/`.
 
 You can also see and edit any scoreboards or storages through the [[Scoreboard-Storage-Viewer]], even while the debugger is paused.
 
