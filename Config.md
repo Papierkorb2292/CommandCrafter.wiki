@@ -30,7 +30,7 @@ If two entries affect the same file, the more specific entry will be used. For e
 
 #### Automatic reload
 
-CommandCrafter makes it possible to automatically reload your packs upon saving a file. This can be enabled with the following feature keys:
+CommandCrafter makes it possible to automatically reload your packs upon saving a file. This can be enabled by setting the following feature keys in the `Command Crafter: Feature Config` VSCode setting:
 - `autoreload.resourcepack` - Reloads resources when saving any file that is part of a resourcepack. (When saving a shader, only shaders will be reloaded)
 - `autoreload.datapack_json`- Reloads datapacks when saving a .json file in a datapack if that file is reloadable. if the file is not reloadable, a log message will be displayed informing you that the world has to be restarted to load changes. CommandCrafter can recognize if [Worldgen Devtools](https://github.com/jacobsjo/worldgen-devtools) is installed, which makes a lot more files reloadable if the `reload_registries` gamerule is turned on (note that turning it on carries the risk of world corruption).
 - `autoreload.datapack_functions` - Reloads datapacks when saving a function file in a datapack. This could cause problems when saving an unfinished command that has unintended consequences.
