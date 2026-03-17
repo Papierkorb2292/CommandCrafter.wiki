@@ -10,7 +10,7 @@ If you didn't download the mod through a launcher, you'll have to put the mod `.
 
 ## VSCode Extension
 
-The VSCode extension is available on the [VSCode marketplace](https://marketplace.visualstudio.com/items?itemName=Papierkorb2292.commandcrafter) or as a [Github Release](https://github.com/Papierkorb2292/CommandCrafter/releases/latest).
+The VSCode extension is available on the [VSCode marketplace](https://marketplace.visualstudio.com/items?itemName=Papierkorb2292.commandcrafter) or on the [Open VSX Registry](https://open-vsx.org/extension/Papierkorb2292/commandcrafter) or as a [Github Release](https://github.com/Papierkorb2292/CommandCrafter/releases/latest).
 
 Alternatively, you can also build it yourself by running `npm install`, `npm install -g @vscode/vsce` and `vsce package` in the `editor_extensions/vscode/commandcrafter` directory, which will generate a `.vsix` file that can be used to install the extension in your editor.
 
