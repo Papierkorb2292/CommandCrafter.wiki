@@ -20,7 +20,7 @@ The following options are available in the settings:
 
 #### Analyzer
 
-The analyzer providing highlighting, errors, etc. has a few optional features that can be disabled: Its optional features are: `completions`, `hovers`, `definitions`, `diagnostics` and `semanticTokens`, which are all enabled by default. To specify one of those features in the feature config across all files, you can use keys like `analyzer.completions`, `analyzer.hovers` etc.
+The analyzer providing highlighting, errors, etc. has a few optional features that can be disabled: Its optional features are: `completions`, `hovers`, `definitions`, `diagnostics`, `color` and `semanticTokens`, which are all enabled by default. To specify one of those features in the feature config across all files, you can use keys like `analyzer.completions`, `analyzer.hovers` etc.
 
 If you want to specify one of those features in only specific types of files, you can add the name of the analyzer after `analyzer`. Two types of analyzers currently exist: `mcfunction` and `json`. For example, if you want to specify a feature only for json/mcmeta files, you can use keys like `analyzer.json.completions`.
 
