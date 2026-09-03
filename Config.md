@@ -5,6 +5,7 @@ The config of the Minecraft mod can be found in your Minecraft folder under `con
 The following options are available in the config:
 
 - `services-port` (number): This defines the network port on which the CommandCrafter services are available. This must match with the address defined in the extension settings. The default is `52853`.
+- `add-ingame-suggestions` (boolean): When set to `true`, the non-vanilla completions that CommandCrafter has (like NBT data/paths) are also available in the chat or in the command block UI. Defaults to `true`.
 - `run-dedicated-server-services` (boolean): This option is only available on dedicated servers. When set to `true`, the CommandCrafter services will be directly available through the running server, so the extension can connect directly to it instead of connecting to the Minecraft client. Note that the server does not perform authentification like it does with Minecraft clients. Thus, when this feature is enabled, it is important to control who has access to the port. It is recommended to use a connection to the Minecraft client instead of the server whenever possible. The default is `false`.
 
 ## VSCode Extension
