@@ -16,6 +16,7 @@ The following options are available in the settings:
 - `Command Crafter: Minecraft Address` (string): The network address on which the extension can open the CommandCrafter services. The default is `localhost:52853`.
 - `Command Crafter: Feature Config` (object): A map of feature names to `"enable"` or `"disable"`. This lets you enable or disable certain features of CommandCrafter. For example, if you want to disable semantic tokens because you have another extension that already does syntax highlighting, you can set the `analyzer.semanticTokens` to `"disable"`. The default enables all language features but disables automatic reloading. [[More info on possible keys]](#feature-keys)
 - `CommandCrafter: Check Extension Compatiblity` (boolean): Whether the extension sould scan for possible conflicts with other extensions (like for syntax highlighting) and prompt the user to fix the conflicts. The default is `true`.
+- `CommandCrafter: Saved File Automatic Reload Delay` (float): Lets you configure a delay (in seconds) for how long the mod should wait before reloading datapacks if you save a file and automatic reload is enabled. Useful when the file has to be synced to a dedicated server first. Defaults to `0`.
 
 ### Feature keys
 
