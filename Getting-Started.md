@@ -26,7 +26,7 @@ Once VSCode is connected to Minecraft, you should get all the nice language serv
 
 Furthermore, once the language server is connected and you enter a world, you can edit scoreboards and storages in VSCode using the "Scoreboard/Storage Viewer" at the bottom of the "Explorer" tab.
 
-[More info](LanguageServer)
+[More info](Language-Server)
 
 ## Debugger
 
